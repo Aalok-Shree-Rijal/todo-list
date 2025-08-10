@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to the ultimate to do list web app!!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <audio>
+        <source src="https://www.soundjay.com/button/sounds/button-3.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <h1 id="quote"></h1>
+    <input type="text" id="quoteInput" placeholder="Enter your quote here.."><br>
+    <input type="button" id="qAdd" value="Add Quote" onclick="addQuote()">
+    <input type="button" id="change" value="Change quote" onclick="changeQuote()">
+    <br>
+
+    <input type="text" id="taskInput" placeholder="Enter your task here..">
+    <input type="button" id="add" value="Add Task" onclick="addTask()">
+
+    <div class="wrapper">
+        <ol id="todoList">
+
+        </ol>
+    </div>
+    <div class="timer">
+        <iframe src="https://vclock.com/" width="500" height="300" frameborder="0"></iframe>
+
+        <!------- need to find a better web for music ------->
+        <!-- <iframe src="https://www.saregama.com/" width="500" height="300" frameborder="0"></iframe> -->
+    </div>
+</body>
+
+</html> 

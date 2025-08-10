@@ -1,0 +1,144 @@
+:root {
+    --bg-color: #f3d686;
+    --text-color-buttons: white;
+    --quote-bg-color: rgb(185, 223, 82);
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+input {
+    background-color: rgb(255, 255, 255);
+    border-style: none;
+    padding: 1rem;
+    accent-color: rgb(186, 233, 17);
+}
+
+input[type='button'] {
+    color: var(--text-color-buttons);
+    background-color: black;
+    border-style: none;
+    border: 1px solid black;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    transition: transform 0.4s ease-in-out;
+}
+
+input[type='button']:hover {
+    transform: scale(0.91)
+}
+
+#change {
+    display: none;
+}
+
+h1 {
+    display: none;
+    width: calc(100%-2rem);
+    font-weight: 600;
+    flex-wrap: 1;
+    flex-grow: 1;
+    flex-shrink: 1;
+    font-size: clamp(1rem, 2rem, 3rem);
+    margin: 0 auto;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--quote-bg-color)
+}
+
+label svg {
+    height: 1.6rem;
+    width: auto;
+    display: inline;
+    color: grey;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+.container {
+    min-width: fit-content;
+    max-width: 50dvw;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+
+}
+
+input[type="checkbox"]:checked+label {
+    background-color: black;
+
+    svg {
+        color: rgba(144, 255, 80, 0.918);
+    }
+}
+
+input[type="checkbox"]:checked~label~.todo-text {
+    text-decoration: line-through;
+}
+
+label~p {
+    display: inline;
+}
+
+@media (max-width: 350px) {
+    h1 {
+        font-size: 1.3rem;
+    }
+}
+
+.custom-cbox {
+    display: flex;
+    height: fit-content;
+    width: fit-content;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+.delete-todo {
+    background-color: var(--bg-color);
+    border: none;
+    width: fit-content;
+    height: auto;
+    margin-left: auto;
+
+    svg {
+        height: 1rem;
+        width: auto;
+        transition: ease-in-out 0.2s;
+        margin-left: 4rem;
+    }
+
+    svg:hover {
+        color: red;
+    }
+}
+
+.todo-text{
+    transform: translate(0.2rem,-0.2rem);
+}
+
+li {
+    display: block;
+    font-size: clamp(1rem, 1.4rem, 3rem);
+    border: 1px solid black;
+    border-radius: 0.4rem;
+    padding: 0.2rem;
+    margin-bottom: 3px;
+    width: fit-content;
+}
+
+iframe{
+    margin-top: 3rem;
+}
+
+#todoList {
+    list-style-type: none;
+    margin-left: auto;
+    transform: translateX(-2.51rem);
+}
